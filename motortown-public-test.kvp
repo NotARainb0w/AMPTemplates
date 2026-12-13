@@ -1,5 +1,5 @@
 Meta.DisplayName=Motor Town Public Test
-Meta.Description=Motor Town Public Test Dedicated Server
+Meta.Description=Motor Town: Behind The Wheel Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
 Meta.Arch=x86_64
@@ -27,8 +27,8 @@ Meta.BreakingReleaseNotes=
 Meta.AppConfigId=dd8fa72d-59a5-42a7-8158-8331c5c8482c
 Meta.ImportableExtensions=[]
 App.DisplayName=Motor Town Public Test
-App.RootDir=./motortown-public-test/
-App.BaseDirectory=./motortown-public-test/2223650/
+App.RootDir=./motortown/
+App.BaseDirectory=./motortown/2223650/
 App.SteamWorkshopDownloadLocation=
 App.ExecutableWin=2223650\MotorTown\Binaries\Win64\MotorTownServer-Win64-Shipping.exe
 App.ExecutableLinux=/usr/bin/wine

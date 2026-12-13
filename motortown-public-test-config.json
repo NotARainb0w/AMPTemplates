@@ -20,7 +20,7 @@
         "FieldName": "ServerName",
         "InputType": "text",
         "ParamFieldName": "$.ServerName",
-        "DefaultValue": "AMP Powered Motor Town Public Test Server",
+        "DefaultValue": "AMP Powered Motor Town: Behind The Wheel Server",
         "EnumValues": {}
     },
     {
