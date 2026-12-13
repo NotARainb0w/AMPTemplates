@@ -455,9 +455,11 @@
         "FieldName": "ServerBranch",
         "InputType": "enum",
         "ParamFieldName": "ServerBranch",
-        "DefaultValue": "public-test",
+        "DefaultValue": "beta -betapassword motortowndedi",
         "EnumValues": {
-            "public-test": "Public Test"
+            "beta -betapassword motortowndedi": "Beta (default)",
+            "test -betapassword motortowndedi": "Test",
+            "public-test -betapassword motortowndedi": "Public Test"
         }
     }
 ]
